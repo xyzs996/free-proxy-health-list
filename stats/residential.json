@@ -1,0 +1,19 @@
+{
+  "bySource": {
+    "ip2proxy_lite": {
+      "lastCheckedAt": "2026-12-19T12:32:55Z",
+      "records": 903
+    },
+    "unknown": {
+      "lastCheckedAt": "2026-12-19T12:32:55Z",
+      "records": 3741
+    }
+  },
+  "classifier": "disabled",
+  "lastClassifiedAt": "2026-12-19T12:32:55Z",
+  "likelyResidential": 903,
+  "nonResidential": 0,
+  "residential": 0,
+  "unknown": 3752,
+  "updatedAt": "2026-12-19T12:47:59Z"
+}

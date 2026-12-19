@@ -1,0 +1,11 @@
+{
+  "freshnessMinutes": 1440,
+  "protocols": {
+    "http": 1917,
+    "https": 1729,
+    "socks4": 977,
+    "socks5": 814
+  },
+  "total": 5437,
+  "updatedAt": "2026-12-19T11:08:42Z"
+}

@@ -1,0 +1,4034 @@
+[
+  {
+    "countriesCount": 117,
+    "fast": 334,
+    "protocols": {
+      "http": 1948,
+      "https": 1897,
+      "socks4": 728,
+      "socks5": 532
+    },
+    "total": 5105,
+    "updatedAt": "2026-12-12T02:34:38Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 384,
+    "protocols": {
+      "http": 1873,
+      "https": 2049,
+      "socks4": 734,
+      "socks5": 550
+    },
+    "total": 5206,
+    "updatedAt": "2026-12-12T03:05:47Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 318,
+    "protocols": {
+      "http": 1879,
+      "https": 1863,
+      "socks4": 717,
+      "socks5": 534
+    },
+    "total": 4993,
+    "updatedAt": "2026-12-12T03:38:11Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 361,
+    "protocols": {
+      "http": 2280,
+      "https": 2030,
+      "socks4": 725,
+      "socks5": 556
+    },
+    "total": 5591,
+    "updatedAt": "2026-12-12T04:08:40Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 373,
+    "protocols": {
+      "http": 2151,
+      "https": 2019,
+      "socks4": 725,
+      "socks5": 579
+    },
+    "total": 5474,
+    "updatedAt": "2026-12-12T04:40:02Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 357,
+    "protocols": {
+      "http": 1876,
+      "https": 1836,
+      "socks4": 720,
+      "socks5": 565
+    },
+    "total": 4997,
+    "updatedAt": "2026-12-12T05:11:30Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 314,
+    "protocols": {
+      "http": 1694,
+      "https": 1645,
+      "socks4": 703,
+      "socks5": 553
+    },
+    "total": 4595,
+    "updatedAt": "2026-12-12T05:42:39Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 368,
+    "protocols": {
+      "http": 1534,
+      "https": 1586,
+      "socks4": 691,
+      "socks5": 535
+    },
+    "total": 4346,
+    "updatedAt": "2026-12-12T06:13:52Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 284,
+    "protocols": {
+      "http": 1750,
+      "https": 1674,
+      "socks4": 696,
+      "socks5": 551
+    },
+    "total": 4671,
+    "updatedAt": "2026-12-12T06:44:58Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 298,
+    "protocols": {
+      "http": 1810,
+      "https": 1630,
+      "socks4": 703,
+      "socks5": 560
+    },
+    "total": 4703,
+    "updatedAt": "2026-12-12T07:17:17Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 278,
+    "protocols": {
+      "http": 1747,
+      "https": 1603,
+      "socks4": 695,
+      "socks5": 537
+    },
+    "total": 4582,
+    "updatedAt": "2026-12-12T07:49:05Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 270,
+    "protocols": {
+      "http": 1623,
+      "https": 1480,
+      "socks4": 694,
+      "socks5": 531
+    },
+    "total": 4328,
+    "updatedAt": "2026-12-12T08:19:56Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 304,
+    "protocols": {
+      "http": 1901,
+      "https": 1603,
+      "socks4": 722,
+      "socks5": 543
+    },
+    "total": 4769,
+    "updatedAt": "2026-12-12T08:50:05Z"
+  },
+  {
+    "countriesCount": 112,
+    "fast": 340,
+    "protocols": {
+      "http": 1687,
+      "https": 1436,
+      "socks4": 712,
+      "socks5": 521
+    },
+    "total": 4356,
+    "updatedAt": "2026-12-12T09:22:19Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 410,
+    "protocols": {
+      "http": 1717,
+      "https": 1531,
+      "socks4": 723,
+      "socks5": 513
+    },
+    "total": 4484,
+    "updatedAt": "2026-12-12T09:54:59Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 421,
+    "protocols": {
+      "http": 1849,
+      "https": 1579,
+      "socks4": 735,
+      "socks5": 518
+    },
+    "total": 4681,
+    "updatedAt": "2026-12-12T10:27:32Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 364,
+    "protocols": {
+      "http": 1727,
+      "https": 1590,
+      "socks4": 731,
+      "socks5": 500
+    },
+    "total": 4548,
+    "updatedAt": "2026-12-12T10:58:41Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 365,
+    "protocols": {
+      "http": 1737,
+      "https": 1578,
+      "socks4": 743,
+      "socks5": 484
+    },
+    "total": 4542,
+    "updatedAt": "2026-12-12T11:29:41Z"
+  },
+  {
+    "countriesCount": 113,
+    "fast": 393,
+    "protocols": {
+      "http": 1702,
+      "https": 1540,
+      "socks4": 753,
+      "socks5": 484
+    },
+    "total": 4479,
+    "updatedAt": "2026-12-12T12:01:32Z"
+  },
+  {
+    "countriesCount": 111,
+    "fast": 357,
+    "protocols": {
+      "http": 1732,
+      "https": 1423,
+      "socks4": 743,
+      "socks5": 470
+    },
+    "total": 4368,
+    "updatedAt": "2026-12-12T12:33:19Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 342,
+    "protocols": {
+      "http": 1498,
+      "https": 1375,
+      "socks4": 753,
+      "socks5": 509
+    },
+    "total": 4135,
+    "updatedAt": "2026-12-12T13:03:17Z"
+  },
+  {
+    "countriesCount": 113,
+    "fast": 414,
+    "protocols": {
+      "http": 1616,
+      "https": 1445,
+      "socks4": 774,
+      "socks5": 518
+    },
+    "total": 4353,
+    "updatedAt": "2026-12-12T13:34:16Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 428,
+    "protocols": {
+      "http": 1552,
+      "https": 1423,
+      "socks4": 791,
+      "socks5": 513
+    },
+    "total": 4279,
+    "updatedAt": "2026-12-12T14:05:34Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 375,
+    "protocols": {
+      "http": 1511,
+      "https": 1524,
+      "socks4": 797,
+      "socks5": 545
+    },
+    "total": 4377,
+    "updatedAt": "2026-12-12T14:38:26Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 390,
+    "protocols": {
+      "http": 1569,
+      "https": 1565,
+      "socks4": 787,
+      "socks5": 567
+    },
+    "total": 4488,
+    "updatedAt": "2026-12-12T15:10:18Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 493,
+    "protocols": {
+      "http": 1568,
+      "https": 1450,
+      "socks4": 746,
+      "socks5": 578
+    },
+    "total": 4342,
+    "updatedAt": "2026-12-12T15:43:06Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 453,
+    "protocols": {
+      "http": 1647,
+      "https": 1546,
+      "socks4": 714,
+      "socks5": 541
+    },
+    "total": 4448,
+    "updatedAt": "2026-12-12T16:14:46Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 499,
+    "protocols": {
+      "http": 1748,
+      "https": 1532,
+      "socks4": 693,
+      "socks5": 576
+    },
+    "total": 4549,
+    "updatedAt": "2026-12-12T16:44:40Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 510,
+    "protocols": {
+      "http": 1603,
+      "https": 1648,
+      "socks4": 645,
+      "socks5": 596
+    },
+    "total": 4492,
+    "updatedAt": "2026-12-12T17:16:04Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 462,
+    "protocols": {
+      "http": 1809,
+      "https": 1594,
+      "socks4": 644,
+      "socks5": 628
+    },
+    "total": 4675,
+    "updatedAt": "2026-12-12T17:47:45Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 347,
+    "protocols": {
+      "http": 1863,
+      "https": 1819,
+      "socks4": 676,
+      "socks5": 578
+    },
+    "total": 4936,
+    "updatedAt": "2026-12-12T18:17:50Z"
+  },
+  {
+    "countriesCount": 113,
+    "fast": 339,
+    "protocols": {
+      "http": 1761,
+      "https": 1885,
+      "socks4": 686,
+      "socks5": 590
+    },
+    "total": 4922,
+    "updatedAt": "2026-12-12T18:49:07Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 475,
+    "protocols": {
+      "http": 2066,
+      "https": 1962,
+      "socks4": 709,
+      "socks5": 579
+    },
+    "total": 5316,
+    "updatedAt": "2026-12-12T19:19:19Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 419,
+    "protocols": {
+      "http": 2053,
+      "https": 2055,
+      "socks4": 685,
+      "socks5": 578
+    },
+    "total": 5371,
+    "updatedAt": "2026-12-12T19:51:25Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 471,
+    "protocols": {
+      "http": 2208,
+      "https": 2178,
+      "socks4": 720,
+      "socks5": 615
+    },
+    "total": 5721,
+    "updatedAt": "2026-12-12T20:23:09Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 444,
+    "protocols": {
+      "http": 2096,
+      "https": 2265,
+      "socks4": 710,
+      "socks5": 600
+    },
+    "total": 5671,
+    "updatedAt": "2026-12-12T20:54:37Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 482,
+    "protocols": {
+      "http": 1877,
+      "https": 2272,
+      "socks4": 760,
+      "socks5": 556
+    },
+    "total": 5465,
+    "updatedAt": "2026-12-12T21:26:57Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 504,
+    "protocols": {
+      "http": 2135,
+      "https": 2337,
+      "socks4": 806,
+      "socks5": 578
+    },
+    "total": 5856,
+    "updatedAt": "2026-12-12T21:57:39Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 569,
+    "protocols": {
+      "http": 2243,
+      "https": 2412,
+      "socks4": 887,
+      "socks5": 615
+    },
+    "total": 6157,
+    "updatedAt": "2026-12-12T22:29:40Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 420,
+    "protocols": {
+      "http": 2411,
+      "https": 2471,
+      "socks4": 765,
+      "socks5": 531
+    },
+    "total": 6178,
+    "updatedAt": "2026-12-12T23:01:22Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 494,
+    "protocols": {
+      "http": 2391,
+      "https": 2524,
+      "socks4": 802,
+      "socks5": 544
+    },
+    "total": 6261,
+    "updatedAt": "2026-12-12T23:32:05Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 481,
+    "protocols": {
+      "http": 2128,
+      "https": 2337,
+      "socks4": 829,
+      "socks5": 553
+    },
+    "total": 5847,
+    "updatedAt": "2026-12-13T00:05:02Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 628,
+    "protocols": {
+      "http": 1905,
+      "https": 2088,
+      "socks4": 862,
+      "socks5": 599
+    },
+    "total": 5454,
+    "updatedAt": "2026-12-13T00:37:44Z"
+  },
+  {
+    "countriesCount": 113,
+    "fast": 647,
+    "protocols": {
+      "http": 1775,
+      "https": 2043,
+      "socks4": 885,
+      "socks5": 601
+    },
+    "total": 5304,
+    "updatedAt": "2026-12-13T01:10:39Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 588,
+    "protocols": {
+      "http": 2074,
+      "https": 2290,
+      "socks4": 917,
+      "socks5": 613
+    },
+    "total": 5894,
+    "updatedAt": "2026-12-13T01:43:01Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 459,
+    "protocols": {
+      "http": 2281,
+      "https": 2400,
+      "socks4": 803,
+      "socks5": 582
+    },
+    "total": 6066,
+    "updatedAt": "2026-12-13T02:15:13Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 477,
+    "protocols": {
+      "http": 2043,
+      "https": 2297,
+      "socks4": 747,
+      "socks5": 567
+    },
+    "total": 5654,
+    "updatedAt": "2026-12-13T02:46:50Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 385,
+    "protocols": {
+      "http": 1960,
+      "https": 2073,
+      "socks4": 710,
+      "socks5": 545
+    },
+    "total": 5288,
+    "updatedAt": "2026-12-13T03:18:18Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 428,
+    "protocols": {
+      "http": 1864,
+      "https": 1903,
+      "socks4": 713,
+      "socks5": 554
+    },
+    "total": 5034,
+    "updatedAt": "2026-12-13T03:50:30Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 378,
+    "protocols": {
+      "http": 1579,
+      "https": 1569,
+      "socks4": 719,
+      "socks5": 555
+    },
+    "total": 4422,
+    "updatedAt": "2026-12-13T04:21:41Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 465,
+    "protocols": {
+      "http": 1867,
+      "https": 1519,
+      "socks4": 729,
+      "socks5": 554
+    },
+    "total": 4669,
+    "updatedAt": "2026-12-13T04:52:47Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 411,
+    "protocols": {
+      "http": 1768,
+      "https": 1475,
+      "socks4": 731,
+      "socks5": 555
+    },
+    "total": 4529,
+    "updatedAt": "2026-12-13T05:24:03Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 387,
+    "protocols": {
+      "http": 1826,
+      "https": 1450,
+      "socks4": 745,
+      "socks5": 538
+    },
+    "total": 4559,
+    "updatedAt": "2026-12-13T05:54:07Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 401,
+    "protocols": {
+      "http": 2026,
+      "https": 1695,
+      "socks4": 736,
+      "socks5": 515
+    },
+    "total": 4972,
+    "updatedAt": "2026-12-13T06:26:19Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 546,
+    "protocols": {
+      "http": 1898,
+      "https": 1725,
+      "socks4": 753,
+      "socks5": 519
+    },
+    "total": 4895,
+    "updatedAt": "2026-12-13T06:58:35Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 371,
+    "protocols": {
+      "http": 1728,
+      "https": 1728,
+      "socks4": 718,
+      "socks5": 505
+    },
+    "total": 4679,
+    "updatedAt": "2026-12-13T07:30:31Z"
+  },
+  {
+    "countriesCount": 111,
+    "fast": 373,
+    "protocols": {
+      "http": 1643,
+      "https": 1571,
+      "socks4": 677,
+      "socks5": 500
+    },
+    "total": 4391,
+    "updatedAt": "2026-12-13T08:01:50Z"
+  },
+  {
+    "countriesCount": 111,
+    "fast": 346,
+    "protocols": {
+      "http": 1706,
+      "https": 1485,
+      "socks4": 654,
+      "socks5": 492
+    },
+    "total": 4337,
+    "updatedAt": "2026-12-13T08:34:09Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 458,
+    "protocols": {
+      "http": 1924,
+      "https": 1532,
+      "socks4": 655,
+      "socks5": 528
+    },
+    "total": 4639,
+    "updatedAt": "2026-12-13T09:05:56Z"
+  },
+  {
+    "countriesCount": 113,
+    "fast": 448,
+    "protocols": {
+      "http": 1773,
+      "https": 1595,
+      "socks4": 658,
+      "socks5": 520
+    },
+    "total": 4546,
+    "updatedAt": "2026-12-13T09:38:02Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 394,
+    "protocols": {
+      "http": 1779,
+      "https": 1674,
+      "socks4": 620,
+      "socks5": 504
+    },
+    "total": 4577,
+    "updatedAt": "2026-12-13T10:08:03Z"
+  },
+  {
+    "countriesCount": 113,
+    "fast": 394,
+    "protocols": {
+      "http": 1760,
+      "https": 1668,
+      "socks4": 627,
+      "socks5": 499
+    },
+    "total": 4554,
+    "updatedAt": "2026-12-13T10:40:26Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 361,
+    "protocols": {
+      "http": 1809,
+      "https": 1523,
+      "socks4": 616,
+      "socks5": 516
+    },
+    "total": 4464,
+    "updatedAt": "2026-12-13T11:12:54Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 370,
+    "protocols": {
+      "http": 1951,
+      "https": 1647,
+      "socks4": 654,
+      "socks5": 519
+    },
+    "total": 4771,
+    "updatedAt": "2026-12-13T11:42:56Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 349,
+    "protocols": {
+      "http": 1807,
+      "https": 1585,
+      "socks4": 653,
+      "socks5": 515
+    },
+    "total": 4560,
+    "updatedAt": "2026-12-13T12:13:59Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 347,
+    "protocols": {
+      "http": 1655,
+      "https": 1508,
+      "socks4": 660,
+      "socks5": 508
+    },
+    "total": 4331,
+    "updatedAt": "2026-12-13T12:46:05Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 310,
+    "protocols": {
+      "http": 1690,
+      "https": 1531,
+      "socks4": 673,
+      "socks5": 532
+    },
+    "total": 4426,
+    "updatedAt": "2026-12-13T13:16:20Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 330,
+    "protocols": {
+      "http": 1731,
+      "https": 1449,
+      "socks4": 649,
+      "socks5": 499
+    },
+    "total": 4328,
+    "updatedAt": "2026-12-13T13:46:42Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 346,
+    "protocols": {
+      "http": 1698,
+      "https": 1361,
+      "socks4": 652,
+      "socks5": 490
+    },
+    "total": 4201,
+    "updatedAt": "2026-12-13T14:17:27Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 330,
+    "protocols": {
+      "http": 1743,
+      "https": 1499,
+      "socks4": 656,
+      "socks5": 499
+    },
+    "total": 4397,
+    "updatedAt": "2026-12-13T14:47:49Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 322,
+    "protocols": {
+      "http": 1983,
+      "https": 1846,
+      "socks4": 659,
+      "socks5": 518
+    },
+    "total": 5006,
+    "updatedAt": "2026-12-13T15:18:22Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 369,
+    "protocols": {
+      "http": 1851,
+      "https": 1684,
+      "socks4": 628,
+      "socks5": 513
+    },
+    "total": 4676,
+    "updatedAt": "2026-12-13T15:50:30Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 363,
+    "protocols": {
+      "http": 1965,
+      "https": 1589,
+      "socks4": 620,
+      "socks5": 531
+    },
+    "total": 4705,
+    "updatedAt": "2026-12-13T16:20:59Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 316,
+    "protocols": {
+      "http": 1885,
+      "https": 1551,
+      "socks4": 621,
+      "socks5": 528
+    },
+    "total": 4585,
+    "updatedAt": "2026-12-13T16:54:02Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 349,
+    "protocols": {
+      "http": 2069,
+      "https": 1713,
+      "socks4": 626,
+      "socks5": 523
+    },
+    "total": 4931,
+    "updatedAt": "2026-12-13T17:25:52Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 346,
+    "protocols": {
+      "http": 2045,
+      "https": 1867,
+      "socks4": 611,
+      "socks5": 494
+    },
+    "total": 5017,
+    "updatedAt": "2026-12-13T17:57:42Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 424,
+    "protocols": {
+      "http": 2019,
+      "https": 1888,
+      "socks4": 627,
+      "socks5": 508
+    },
+    "total": 5042,
+    "updatedAt": "2026-12-13T18:28:11Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 432,
+    "protocols": {
+      "http": 2191,
+      "https": 1910,
+      "socks4": 673,
+      "socks5": 549
+    },
+    "total": 5323,
+    "updatedAt": "2026-12-13T19:00:33Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 402,
+    "protocols": {
+      "http": 2089,
+      "https": 1704,
+      "socks4": 672,
+      "socks5": 530
+    },
+    "total": 4995,
+    "updatedAt": "2026-12-13T19:31:09Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 356,
+    "protocols": {
+      "http": 1930,
+      "https": 1739,
+      "socks4": 661,
+      "socks5": 522
+    },
+    "total": 4852,
+    "updatedAt": "2026-12-13T20:02:29Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 342,
+    "protocols": {
+      "http": 2237,
+      "https": 2125,
+      "socks4": 682,
+      "socks5": 547
+    },
+    "total": 5591,
+    "updatedAt": "2026-12-13T20:35:43Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 383,
+    "protocols": {
+      "http": 2478,
+      "https": 2325,
+      "socks4": 694,
+      "socks5": 552
+    },
+    "total": 6049,
+    "updatedAt": "2026-12-13T21:06:02Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 445,
+    "protocols": {
+      "http": 2516,
+      "https": 2524,
+      "socks4": 706,
+      "socks5": 556
+    },
+    "total": 6302,
+    "updatedAt": "2026-12-13T21:37:28Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 390,
+    "protocols": {
+      "http": 2581,
+      "https": 2509,
+      "socks4": 685,
+      "socks5": 544
+    },
+    "total": 6319,
+    "updatedAt": "2026-12-13T22:08:48Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 410,
+    "protocols": {
+      "http": 2572,
+      "https": 2451,
+      "socks4": 670,
+      "socks5": 503
+    },
+    "total": 6196,
+    "updatedAt": "2026-12-13T22:40:57Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 489,
+    "protocols": {
+      "http": 2517,
+      "https": 2504,
+      "socks4": 673,
+      "socks5": 521
+    },
+    "total": 6215,
+    "updatedAt": "2026-12-13T23:13:43Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 443,
+    "protocols": {
+      "http": 2072,
+      "https": 2314,
+      "socks4": 694,
+      "socks5": 531
+    },
+    "total": 5611,
+    "updatedAt": "2026-12-13T23:46:06Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 417,
+    "protocols": {
+      "http": 2040,
+      "https": 2101,
+      "socks4": 698,
+      "socks5": 512
+    },
+    "total": 5351,
+    "updatedAt": "2026-12-14T00:16:57Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 353,
+    "protocols": {
+      "http": 2101,
+      "https": 2106,
+      "socks4": 707,
+      "socks5": 511
+    },
+    "total": 5425,
+    "updatedAt": "2026-12-14T00:48:37Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 411,
+    "protocols": {
+      "http": 2025,
+      "https": 2058,
+      "socks4": 692,
+      "socks5": 528
+    },
+    "total": 5303,
+    "updatedAt": "2026-12-14T01:19:08Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 504,
+    "protocols": {
+      "http": 2116,
+      "https": 1876,
+      "socks4": 686,
+      "socks5": 522
+    },
+    "total": 5200,
+    "updatedAt": "2026-12-14T01:51:02Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 388,
+    "protocols": {
+      "http": 2104,
+      "https": 1863,
+      "socks4": 673,
+      "socks5": 530
+    },
+    "total": 5170,
+    "updatedAt": "2026-12-14T02:21:50Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 496,
+    "protocols": {
+      "http": 2082,
+      "https": 1886,
+      "socks4": 683,
+      "socks5": 523
+    },
+    "total": 5174,
+    "updatedAt": "2026-12-14T02:53:42Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 464,
+    "protocols": {
+      "http": 2342,
+      "https": 2009,
+      "socks4": 700,
+      "socks5": 527
+    },
+    "total": 5578,
+    "updatedAt": "2026-12-14T03:23:06Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 381,
+    "protocols": {
+      "http": 2143,
+      "https": 2062,
+      "socks4": 711,
+      "socks5": 548
+    },
+    "total": 5464,
+    "updatedAt": "2026-12-14T03:53:55Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 311,
+    "protocols": {
+      "http": 2078,
+      "https": 2113,
+      "socks4": 699,
+      "socks5": 551
+    },
+    "total": 5441,
+    "updatedAt": "2026-12-14T04:25:37Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 385,
+    "protocols": {
+      "http": 2154,
+      "https": 2088,
+      "socks4": 704,
+      "socks5": 551
+    },
+    "total": 5497,
+    "updatedAt": "2026-12-14T04:58:06Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 416,
+    "protocols": {
+      "http": 2264,
+      "https": 2078,
+      "socks4": 690,
+      "socks5": 526
+    },
+    "total": 5558,
+    "updatedAt": "2026-12-14T05:28:35Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 361,
+    "protocols": {
+      "http": 2038,
+      "https": 1907,
+      "socks4": 675,
+      "socks5": 504
+    },
+    "total": 5124,
+    "updatedAt": "2026-12-14T05:59:24Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 367,
+    "protocols": {
+      "http": 2046,
+      "https": 1930,
+      "socks4": 694,
+      "socks5": 552
+    },
+    "total": 5222,
+    "updatedAt": "2026-12-14T06:32:02Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 422,
+    "protocols": {
+      "http": 1971,
+      "https": 2029,
+      "socks4": 707,
+      "socks5": 571
+    },
+    "total": 5278,
+    "updatedAt": "2026-12-14T07:04:39Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 489,
+    "protocols": {
+      "http": 1819,
+      "https": 1869,
+      "socks4": 703,
+      "socks5": 578
+    },
+    "total": 4969,
+    "updatedAt": "2026-12-14T07:37:16Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 357,
+    "protocols": {
+      "http": 1868,
+      "https": 1963,
+      "socks4": 717,
+      "socks5": 560
+    },
+    "total": 5108,
+    "updatedAt": "2026-12-14T08:09:46Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 428,
+    "protocols": {
+      "http": 2161,
+      "https": 2076,
+      "socks4": 730,
+      "socks5": 562
+    },
+    "total": 5529,
+    "updatedAt": "2026-12-14T08:41:15Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 460,
+    "protocols": {
+      "http": 1926,
+      "https": 1977,
+      "socks4": 723,
+      "socks5": 550
+    },
+    "total": 5176,
+    "updatedAt": "2026-12-14T09:11:10Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 325,
+    "protocols": {
+      "http": 1801,
+      "https": 1860,
+      "socks4": 725,
+      "socks5": 522
+    },
+    "total": 4908,
+    "updatedAt": "2026-12-14T09:43:53Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 338,
+    "protocols": {
+      "http": 1830,
+      "https": 1808,
+      "socks4": 685,
+      "socks5": 517
+    },
+    "total": 4840,
+    "updatedAt": "2026-12-14T10:14:27Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 374,
+    "protocols": {
+      "http": 1802,
+      "https": 1734,
+      "socks4": 680,
+      "socks5": 537
+    },
+    "total": 4753,
+    "updatedAt": "2026-12-14T10:46:18Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 520,
+    "protocols": {
+      "http": 1802,
+      "https": 1863,
+      "socks4": 693,
+      "socks5": 553
+    },
+    "total": 4911,
+    "updatedAt": "2026-12-14T11:18:10Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 359,
+    "protocols": {
+      "http": 1571,
+      "https": 1977,
+      "socks4": 714,
+      "socks5": 572
+    },
+    "total": 4834,
+    "updatedAt": "2026-12-14T11:50:27Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 305,
+    "protocols": {
+      "http": 1744,
+      "https": 1915,
+      "socks4": 700,
+      "socks5": 549
+    },
+    "total": 4908,
+    "updatedAt": "2026-12-14T12:20:39Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 321,
+    "protocols": {
+      "http": 1893,
+      "https": 1973,
+      "socks4": 699,
+      "socks5": 526
+    },
+    "total": 5091,
+    "updatedAt": "2026-12-14T12:51:20Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 356,
+    "protocols": {
+      "http": 1798,
+      "https": 1869,
+      "socks4": 699,
+      "socks5": 549
+    },
+    "total": 4915,
+    "updatedAt": "2026-12-14T13:23:58Z"
+  },
+  {
+    "countriesCount": 113,
+    "fast": 458,
+    "protocols": {
+      "http": 1862,
+      "https": 1923,
+      "socks4": 727,
+      "socks5": 564
+    },
+    "total": 5076,
+    "updatedAt": "2026-12-14T13:55:28Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 389,
+    "protocols": {
+      "http": 1798,
+      "https": 1695,
+      "socks4": 732,
+      "socks5": 547
+    },
+    "total": 4772,
+    "updatedAt": "2026-12-14T14:28:05Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 426,
+    "protocols": {
+      "http": 1620,
+      "https": 1611,
+      "socks4": 747,
+      "socks5": 562
+    },
+    "total": 4540,
+    "updatedAt": "2026-12-14T15:00:05Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 556,
+    "protocols": {
+      "http": 1740,
+      "https": 1783,
+      "socks4": 745,
+      "socks5": 595
+    },
+    "total": 4863,
+    "updatedAt": "2026-12-14T15:30:39Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 541,
+    "protocols": {
+      "http": 2002,
+      "https": 2027,
+      "socks4": 761,
+      "socks5": 638
+    },
+    "total": 5428,
+    "updatedAt": "2026-12-14T16:01:31Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 367,
+    "protocols": {
+      "http": 1928,
+      "https": 2177,
+      "socks4": 725,
+      "socks5": 578
+    },
+    "total": 5408,
+    "updatedAt": "2026-12-14T16:34:33Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 495,
+    "protocols": {
+      "http": 2253,
+      "https": 2106,
+      "socks4": 756,
+      "socks5": 615
+    },
+    "total": 5730,
+    "updatedAt": "2026-12-14T17:05:10Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 396,
+    "protocols": {
+      "http": 2291,
+      "https": 2137,
+      "socks4": 753,
+      "socks5": 608
+    },
+    "total": 5789,
+    "updatedAt": "2026-12-14T17:35:53Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 487,
+    "protocols": {
+      "http": 2279,
+      "https": 2144,
+      "socks4": 744,
+      "socks5": 586
+    },
+    "total": 5753,
+    "updatedAt": "2026-12-14T18:08:37Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 410,
+    "protocols": {
+      "http": 2252,
+      "https": 2187,
+      "socks4": 750,
+      "socks5": 585
+    },
+    "total": 5774,
+    "updatedAt": "2026-12-14T18:41:28Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 512,
+    "protocols": {
+      "http": 2581,
+      "https": 2363,
+      "socks4": 759,
+      "socks5": 616
+    },
+    "total": 6319,
+    "updatedAt": "2026-12-14T19:12:01Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 619,
+    "protocols": {
+      "http": 2613,
+      "https": 2355,
+      "socks4": 752,
+      "socks5": 614
+    },
+    "total": 6334,
+    "updatedAt": "2026-12-14T19:44:27Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 507,
+    "protocols": {
+      "http": 2285,
+      "https": 2114,
+      "socks4": 782,
+      "socks5": 600
+    },
+    "total": 5781,
+    "updatedAt": "2026-12-14T20:17:05Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 455,
+    "protocols": {
+      "http": 2122,
+      "https": 2067,
+      "socks4": 792,
+      "socks5": 590
+    },
+    "total": 5571,
+    "updatedAt": "2026-12-14T20:49:44Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 848,
+    "protocols": {
+      "http": 1873,
+      "https": 2017,
+      "socks4": 837,
+      "socks5": 840
+    },
+    "total": 5567,
+    "updatedAt": "2026-12-14T21:22:26Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 631,
+    "protocols": {
+      "http": 1925,
+      "https": 2206,
+      "socks4": 834,
+      "socks5": 776
+    },
+    "total": 5741,
+    "updatedAt": "2026-12-14T21:53:34Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 488,
+    "protocols": {
+      "http": 2164,
+      "https": 2220,
+      "socks4": 859,
+      "socks5": 789
+    },
+    "total": 6032,
+    "updatedAt": "2026-12-14T22:24:12Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 522,
+    "protocols": {
+      "http": 2241,
+      "https": 2213,
+      "socks4": 841,
+      "socks5": 768
+    },
+    "total": 6063,
+    "updatedAt": "2026-12-14T22:54:23Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 675,
+    "protocols": {
+      "http": 2160,
+      "https": 2408,
+      "socks4": 837,
+      "socks5": 818
+    },
+    "total": 6223,
+    "updatedAt": "2026-12-14T23:26:33Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 762,
+    "protocols": {
+      "http": 2133,
+      "https": 2285,
+      "socks4": 828,
+      "socks5": 760
+    },
+    "total": 6006,
+    "updatedAt": "2026-12-14T23:59:23Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 755,
+    "protocols": {
+      "http": 1836,
+      "https": 2199,
+      "socks4": 836,
+      "socks5": 772
+    },
+    "total": 5643,
+    "updatedAt": "2026-12-15T00:31:10Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 447,
+    "protocols": {
+      "http": 1785,
+      "https": 2112,
+      "socks4": 807,
+      "socks5": 579
+    },
+    "total": 5283,
+    "updatedAt": "2026-12-15T01:02:44Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 438,
+    "protocols": {
+      "http": 1479,
+      "https": 1883,
+      "socks4": 808,
+      "socks5": 564
+    },
+    "total": 4734,
+    "updatedAt": "2026-12-15T01:33:56Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 497,
+    "protocols": {
+      "http": 1571,
+      "https": 1519,
+      "socks4": 750,
+      "socks5": 516
+    },
+    "total": 4356,
+    "updatedAt": "2026-12-15T02:04:59Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 548,
+    "protocols": {
+      "http": 2457,
+      "https": 1711,
+      "socks4": 789,
+      "socks5": 547
+    },
+    "total": 5504,
+    "updatedAt": "2026-12-15T02:35:32Z"
+  },
+  {
+    "countriesCount": 113,
+    "fast": 332,
+    "protocols": {
+      "http": 1970,
+      "https": 1238,
+      "socks4": 636,
+      "socks5": 407
+    },
+    "total": 4251,
+    "updatedAt": "2026-12-15T03:08:00Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 421,
+    "protocols": {
+      "http": 2318,
+      "https": 1481,
+      "socks4": 757,
+      "socks5": 393
+    },
+    "total": 4949,
+    "updatedAt": "2026-12-15T03:38:48Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 498,
+    "protocols": {
+      "http": 2318,
+      "https": 1703,
+      "socks4": 849,
+      "socks5": 470
+    },
+    "total": 5340,
+    "updatedAt": "2026-12-15T04:08:44Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 385,
+    "protocols": {
+      "http": 1467,
+      "https": 1805,
+      "socks4": 840,
+      "socks5": 475
+    },
+    "total": 4587,
+    "updatedAt": "2026-12-15T04:39:43Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 385,
+    "protocols": {
+      "http": 1467,
+      "https": 1805,
+      "socks4": 840,
+      "socks5": 479
+    },
+    "total": 4591,
+    "updatedAt": "2026-12-15T05:11:54Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 338,
+    "protocols": {
+      "http": 1826,
+      "https": 1721,
+      "socks4": 660,
+      "socks5": 396
+    },
+    "total": 4603,
+    "updatedAt": "2026-12-15T06:15:03Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 320,
+    "protocols": {
+      "http": 1826,
+      "https": 1450,
+      "socks4": 651,
+      "socks5": 384
+    },
+    "total": 4311,
+    "updatedAt": "2026-12-15T06:44:44Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 320,
+    "protocols": {
+      "http": 1826,
+      "https": 1450,
+      "socks4": 651,
+      "socks5": 386
+    },
+    "total": 4313,
+    "updatedAt": "2026-12-15T07:15:27Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 320,
+    "protocols": {
+      "http": 1826,
+      "https": 1450,
+      "socks4": 651,
+      "socks5": 388
+    },
+    "total": 4315,
+    "updatedAt": "2026-12-15T07:45:32Z"
+  },
+  {
+    "countriesCount": 113,
+    "fast": 485,
+    "protocols": {
+      "http": 1128,
+      "https": 804,
+      "socks4": 803,
+      "socks5": 332
+    },
+    "total": 3067,
+    "updatedAt": "2026-12-15T08:16:11Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 558,
+    "protocols": {
+      "http": 1938,
+      "https": 1339,
+      "socks4": 970,
+      "socks5": 495
+    },
+    "total": 4742,
+    "updatedAt": "2026-12-15T08:47:12Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 607,
+    "protocols": {
+      "http": 1933,
+      "https": 1454,
+      "socks4": 1041,
+      "socks5": 499
+    },
+    "total": 4927,
+    "updatedAt": "2026-12-15T09:20:39Z"
+  },
+  {
+    "countriesCount": 105,
+    "fast": 398,
+    "protocols": {
+      "http": 1102,
+      "https": 901,
+      "socks4": 720,
+      "socks5": 373
+    },
+    "total": 3096,
+    "updatedAt": "2026-12-15T09:50:33Z"
+  },
+  {
+    "countriesCount": 105,
+    "fast": 236,
+    "protocols": {
+      "http": 1039,
+      "https": 860,
+      "socks4": 511,
+      "socks5": 368
+    },
+    "total": 2778,
+    "updatedAt": "2026-12-15T10:22:15Z"
+  },
+  {
+    "countriesCount": 108,
+    "fast": 534,
+    "protocols": {
+      "http": 1323,
+      "https": 659,
+      "socks4": 623,
+      "socks5": 518
+    },
+    "total": 3123,
+    "updatedAt": "2026-12-15T11:59:06Z"
+  },
+  {
+    "countriesCount": 108,
+    "fast": 538,
+    "protocols": {
+      "http": 1292,
+      "https": 659,
+      "socks4": 652,
+      "socks5": 528
+    },
+    "total": 3131,
+    "updatedAt": "2026-12-15T12:31:04Z"
+  },
+  {
+    "countriesCount": 105,
+    "fast": 618,
+    "protocols": {
+      "http": 1057,
+      "https": 617,
+      "socks4": 737,
+      "socks5": 730
+    },
+    "total": 3141,
+    "updatedAt": "2026-12-15T13:02:54Z"
+  },
+  {
+    "countriesCount": 107,
+    "fast": 622,
+    "protocols": {
+      "http": 806,
+      "https": 841,
+      "socks4": 844,
+      "socks5": 814
+    },
+    "total": 3305,
+    "updatedAt": "2026-12-15T13:34:34Z"
+  },
+  {
+    "countriesCount": 105,
+    "fast": 532,
+    "protocols": {
+      "http": 831,
+      "https": 718,
+      "socks4": 798,
+      "socks5": 622
+    },
+    "total": 2969,
+    "updatedAt": "2026-12-15T14:07:16Z"
+  },
+  {
+    "countriesCount": 106,
+    "fast": 448,
+    "protocols": {
+      "http": 1084,
+      "https": 987,
+      "socks4": 677,
+      "socks5": 626
+    },
+    "total": 3374,
+    "updatedAt": "2026-12-15T14:38:51Z"
+  },
+  {
+    "countriesCount": 106,
+    "fast": 359,
+    "protocols": {
+      "http": 1113,
+      "https": 748,
+      "socks4": 637,
+      "socks5": 507
+    },
+    "total": 3005,
+    "updatedAt": "2026-12-15T15:09:05Z"
+  },
+  {
+    "countriesCount": 107,
+    "fast": 315,
+    "protocols": {
+      "http": 1525,
+      "https": 770,
+      "socks4": 658,
+      "socks5": 386
+    },
+    "total": 3339,
+    "updatedAt": "2026-12-15T15:41:05Z"
+  },
+  {
+    "countriesCount": 99,
+    "fast": 257,
+    "protocols": {
+      "http": 918,
+      "https": 682,
+      "socks4": 499,
+      "socks5": 272
+    },
+    "total": 2371,
+    "updatedAt": "2026-12-15T16:13:35Z"
+  },
+  {
+    "countriesCount": 105,
+    "fast": 597,
+    "protocols": {
+      "http": 1589,
+      "https": 455,
+      "socks4": 682,
+      "socks5": 382
+    },
+    "total": 3108,
+    "updatedAt": "2026-12-15T16:46:30Z"
+  },
+  {
+    "countriesCount": 105,
+    "fast": 501,
+    "protocols": {
+      "http": 1199,
+      "https": 403,
+      "socks4": 627,
+      "socks5": 384
+    },
+    "total": 2613,
+    "updatedAt": "2026-12-15T17:19:03Z"
+  },
+  {
+    "countriesCount": 105,
+    "fast": 501,
+    "protocols": {
+      "http": 1199,
+      "https": 388,
+      "socks4": 627,
+      "socks5": 387
+    },
+    "total": 2601,
+    "updatedAt": "2026-12-15T17:49:19Z"
+  },
+  {
+    "countriesCount": 112,
+    "fast": 386,
+    "protocols": {
+      "http": 1502,
+      "https": 618,
+      "socks4": 635,
+      "socks5": 349
+    },
+    "total": 3104,
+    "updatedAt": "2026-12-15T18:19:35Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 355,
+    "protocols": {
+      "http": 1460,
+      "https": 1197,
+      "socks4": 770,
+      "socks5": 466
+    },
+    "total": 3893,
+    "updatedAt": "2026-12-15T18:49:59Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 656,
+    "protocols": {
+      "http": 1439,
+      "https": 1462,
+      "socks4": 879,
+      "socks5": 740
+    },
+    "total": 4520,
+    "updatedAt": "2026-12-15T19:20:38Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 423,
+    "protocols": {
+      "http": 1203,
+      "https": 1386,
+      "socks4": 777,
+      "socks5": 656
+    },
+    "total": 4022,
+    "updatedAt": "2026-12-15T19:52:56Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 569,
+    "protocols": {
+      "http": 1463,
+      "https": 2003,
+      "socks4": 892,
+      "socks5": 876
+    },
+    "total": 5234,
+    "updatedAt": "2026-12-15T20:25:26Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 521,
+    "protocols": {
+      "http": 1600,
+      "https": 1997,
+      "socks4": 831,
+      "socks5": 797
+    },
+    "total": 5225,
+    "updatedAt": "2026-12-15T20:58:06Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 485,
+    "protocols": {
+      "http": 1616,
+      "https": 1504,
+      "socks4": 847,
+      "socks5": 542
+    },
+    "total": 4509,
+    "updatedAt": "2026-12-15T22:00:48Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 888,
+    "protocols": {
+      "http": 2795,
+      "https": 1593,
+      "socks4": 773,
+      "socks5": 521
+    },
+    "total": 5682,
+    "updatedAt": "2026-12-15T22:33:36Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 790,
+    "protocols": {
+      "http": 2213,
+      "https": 1313,
+      "socks4": 675,
+      "socks5": 648
+    },
+    "total": 4849,
+    "updatedAt": "2026-12-15T23:04:17Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 790,
+    "protocols": {
+      "http": 2213,
+      "https": 1313,
+      "socks4": 675,
+      "socks5": 648
+    },
+    "total": 4849,
+    "updatedAt": "2026-12-15T23:34:07Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 687,
+    "protocols": {
+      "http": 2669,
+      "https": 1902,
+      "socks4": 831,
+      "socks5": 741
+    },
+    "total": 6143,
+    "updatedAt": "2026-12-16T00:04:29Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 693,
+    "protocols": {
+      "http": 1517,
+      "https": 1525,
+      "socks4": 1048,
+      "socks5": 501
+    },
+    "total": 4591,
+    "updatedAt": "2026-12-16T00:36:24Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 530,
+    "protocols": {
+      "http": 1601,
+      "https": 1608,
+      "socks4": 895,
+      "socks5": 504
+    },
+    "total": 4608,
+    "updatedAt": "2026-12-16T01:08:37Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 652,
+    "protocols": {
+      "http": 1646,
+      "https": 1868,
+      "socks4": 982,
+      "socks5": 546
+    },
+    "total": 5042,
+    "updatedAt": "2026-12-16T01:41:36Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 608,
+    "protocols": {
+      "http": 1169,
+      "https": 1683,
+      "socks4": 952,
+      "socks5": 505
+    },
+    "total": 4309,
+    "updatedAt": "2026-12-16T02:12:54Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 486,
+    "protocols": {
+      "http": 2338,
+      "https": 1727,
+      "socks4": 774,
+      "socks5": 544
+    },
+    "total": 5383,
+    "updatedAt": "2026-12-16T02:44:12Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 523,
+    "protocols": {
+      "http": 1601,
+      "https": 2249,
+      "socks4": 841,
+      "socks5": 645
+    },
+    "total": 5336,
+    "updatedAt": "2026-12-16T03:15:39Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 551,
+    "protocols": {
+      "http": 1274,
+      "https": 2164,
+      "socks4": 893,
+      "socks5": 685
+    },
+    "total": 5016,
+    "updatedAt": "2026-12-16T03:48:33Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 412,
+    "protocols": {
+      "http": 1466,
+      "https": 2168,
+      "socks4": 905,
+      "socks5": 647
+    },
+    "total": 5186,
+    "updatedAt": "2026-12-16T04:21:19Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 394,
+    "protocols": {
+      "http": 2036,
+      "https": 2246,
+      "socks4": 881,
+      "socks5": 651
+    },
+    "total": 5814,
+    "updatedAt": "2026-12-16T04:53:44Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 439,
+    "protocols": {
+      "http": 2480,
+      "https": 2790,
+      "socks4": 882,
+      "socks5": 661
+    },
+    "total": 6813,
+    "updatedAt": "2026-12-16T05:25:18Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 415,
+    "protocols": {
+      "http": 1870,
+      "https": 2652,
+      "socks4": 864,
+      "socks5": 635
+    },
+    "total": 6021,
+    "updatedAt": "2026-12-16T05:57:21Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 363,
+    "protocols": {
+      "http": 1597,
+      "https": 2309,
+      "socks4": 861,
+      "socks5": 659
+    },
+    "total": 5426,
+    "updatedAt": "2026-12-16T06:28:23Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 386,
+    "protocols": {
+      "http": 1928,
+      "https": 1873,
+      "socks4": 808,
+      "socks5": 608
+    },
+    "total": 5217,
+    "updatedAt": "2026-12-16T07:01:04Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 365,
+    "protocols": {
+      "http": 2104,
+      "https": 1959,
+      "socks4": 796,
+      "socks5": 606
+    },
+    "total": 5465,
+    "updatedAt": "2026-12-16T07:32:13Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 306,
+    "protocols": {
+      "http": 1679,
+      "https": 2079,
+      "socks4": 820,
+      "socks5": 652
+    },
+    "total": 5230,
+    "updatedAt": "2026-12-16T08:02:51Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 338,
+    "protocols": {
+      "http": 1523,
+      "https": 2054,
+      "socks4": 817,
+      "socks5": 674
+    },
+    "total": 5068,
+    "updatedAt": "2026-12-16T08:35:48Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 370,
+    "protocols": {
+      "http": 1386,
+      "https": 1667,
+      "socks4": 812,
+      "socks5": 676
+    },
+    "total": 4541,
+    "updatedAt": "2026-12-16T09:06:14Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 312,
+    "protocols": {
+      "http": 1129,
+      "https": 1618,
+      "socks4": 802,
+      "socks5": 648
+    },
+    "total": 4197,
+    "updatedAt": "2026-12-16T09:38:30Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 327,
+    "protocols": {
+      "http": 1060,
+      "https": 1232,
+      "socks4": 807,
+      "socks5": 657
+    },
+    "total": 3756,
+    "updatedAt": "2026-12-16T10:11:16Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 285,
+    "protocols": {
+      "http": 1002,
+      "https": 1186,
+      "socks4": 805,
+      "socks5": 622
+    },
+    "total": 3615,
+    "updatedAt": "2026-12-16T10:41:37Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 332,
+    "protocols": {
+      "http": 1165,
+      "https": 1144,
+      "socks4": 788,
+      "socks5": 654
+    },
+    "total": 3751,
+    "updatedAt": "2026-12-16T11:12:21Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 366,
+    "protocols": {
+      "http": 1374,
+      "https": 1339,
+      "socks4": 771,
+      "socks5": 639
+    },
+    "total": 4123,
+    "updatedAt": "2026-12-16T11:43:00Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 344,
+    "protocols": {
+      "http": 1372,
+      "https": 1435,
+      "socks4": 785,
+      "socks5": 646
+    },
+    "total": 4238,
+    "updatedAt": "2026-12-16T12:14:54Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 361,
+    "protocols": {
+      "http": 1330,
+      "https": 1339,
+      "socks4": 777,
+      "socks5": 585
+    },
+    "total": 4031,
+    "updatedAt": "2026-12-16T12:47:52Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 340,
+    "protocols": {
+      "http": 1338,
+      "https": 1392,
+      "socks4": 786,
+      "socks5": 606
+    },
+    "total": 4122,
+    "updatedAt": "2026-12-16T13:20:35Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 361,
+    "protocols": {
+      "http": 1404,
+      "https": 1512,
+      "socks4": 776,
+      "socks5": 594
+    },
+    "total": 4286,
+    "updatedAt": "2026-12-16T13:53:03Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 325,
+    "protocols": {
+      "http": 1319,
+      "https": 1537,
+      "socks4": 784,
+      "socks5": 605
+    },
+    "total": 4245,
+    "updatedAt": "2026-12-16T14:25:17Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 318,
+    "protocols": {
+      "http": 1279,
+      "https": 1568,
+      "socks4": 742,
+      "socks5": 600
+    },
+    "total": 4189,
+    "updatedAt": "2026-12-16T14:55:31Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 402,
+    "protocols": {
+      "http": 1550,
+      "https": 1719,
+      "socks4": 772,
+      "socks5": 608
+    },
+    "total": 4649,
+    "updatedAt": "2026-12-16T15:26:05Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 449,
+    "protocols": {
+      "http": 1590,
+      "https": 1826,
+      "socks4": 775,
+      "socks5": 592
+    },
+    "total": 4783,
+    "updatedAt": "2026-12-16T15:58:01Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 342,
+    "protocols": {
+      "http": 1594,
+      "https": 1885,
+      "socks4": 759,
+      "socks5": 597
+    },
+    "total": 4835,
+    "updatedAt": "2026-12-16T16:30:30Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 291,
+    "protocols": {
+      "http": 1476,
+      "https": 1918,
+      "socks4": 735,
+      "socks5": 595
+    },
+    "total": 4724,
+    "updatedAt": "2026-12-16T17:02:19Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 264,
+    "protocols": {
+      "http": 1366,
+      "https": 1765,
+      "socks4": 723,
+      "socks5": 596
+    },
+    "total": 4450,
+    "updatedAt": "2026-12-16T17:35:07Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 291,
+    "protocols": {
+      "http": 1387,
+      "https": 1733,
+      "socks4": 739,
+      "socks5": 616
+    },
+    "total": 4475,
+    "updatedAt": "2026-12-16T18:07:30Z"
+  },
+  {
+    "countriesCount": 113,
+    "fast": 275,
+    "protocols": {
+      "http": 1502,
+      "https": 1604,
+      "socks4": 756,
+      "socks5": 633
+    },
+    "total": 4495,
+    "updatedAt": "2026-12-16T18:37:55Z"
+  },
+  {
+    "countriesCount": 115,
+    "fast": 362,
+    "protocols": {
+      "http": 1699,
+      "https": 1716,
+      "socks4": 804,
+      "socks5": 667
+    },
+    "total": 4886,
+    "updatedAt": "2026-12-16T19:08:43Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 380,
+    "protocols": {
+      "http": 1689,
+      "https": 1938,
+      "socks4": 827,
+      "socks5": 636
+    },
+    "total": 5090,
+    "updatedAt": "2026-12-16T19:39:00Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 394,
+    "protocols": {
+      "http": 1637,
+      "https": 2036,
+      "socks4": 821,
+      "socks5": 634
+    },
+    "total": 5128,
+    "updatedAt": "2026-12-16T20:10:02Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 352,
+    "protocols": {
+      "http": 1665,
+      "https": 1914,
+      "socks4": 811,
+      "socks5": 620
+    },
+    "total": 5010,
+    "updatedAt": "2026-12-16T20:41:50Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 334,
+    "protocols": {
+      "http": 1628,
+      "https": 1961,
+      "socks4": 810,
+      "socks5": 617
+    },
+    "total": 5016,
+    "updatedAt": "2026-12-16T21:13:29Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 382,
+    "protocols": {
+      "http": 2276,
+      "https": 2486,
+      "socks4": 808,
+      "socks5": 595
+    },
+    "total": 6165,
+    "updatedAt": "2026-12-16T21:45:40Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 347,
+    "protocols": {
+      "http": 2043,
+      "https": 2639,
+      "socks4": 800,
+      "socks5": 615
+    },
+    "total": 6097,
+    "updatedAt": "2026-12-16T22:18:22Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 404,
+    "protocols": {
+      "http": 2318,
+      "https": 2637,
+      "socks4": 782,
+      "socks5": 642
+    },
+    "total": 6379,
+    "updatedAt": "2026-12-16T22:50:52Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 448,
+    "protocols": {
+      "http": 2312,
+      "https": 2604,
+      "socks4": 780,
+      "socks5": 656
+    },
+    "total": 6352,
+    "updatedAt": "2026-12-16T23:21:19Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 400,
+    "protocols": {
+      "http": 2198,
+      "https": 2779,
+      "socks4": 815,
+      "socks5": 687
+    },
+    "total": 6479,
+    "updatedAt": "2026-12-16T23:53:45Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 361,
+    "protocols": {
+      "http": 1676,
+      "https": 2383,
+      "socks4": 824,
+      "socks5": 672
+    },
+    "total": 5555,
+    "updatedAt": "2026-12-17T00:25:55Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 356,
+    "protocols": {
+      "http": 1713,
+      "https": 2328,
+      "socks4": 825,
+      "socks5": 656
+    },
+    "total": 5522,
+    "updatedAt": "2026-12-17T00:56:37Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 382,
+    "protocols": {
+      "http": 1364,
+      "https": 1971,
+      "socks4": 808,
+      "socks5": 648
+    },
+    "total": 4791,
+    "updatedAt": "2026-12-17T01:26:41Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 438,
+    "protocols": {
+      "http": 1862,
+      "https": 2260,
+      "socks4": 820,
+      "socks5": 710
+    },
+    "total": 5652,
+    "updatedAt": "2026-12-17T01:58:54Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 399,
+    "protocols": {
+      "http": 2062,
+      "https": 2329,
+      "socks4": 823,
+      "socks5": 666
+    },
+    "total": 5880,
+    "updatedAt": "2026-12-17T02:29:11Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 345,
+    "protocols": {
+      "http": 1888,
+      "https": 2184,
+      "socks4": 806,
+      "socks5": 638
+    },
+    "total": 5516,
+    "updatedAt": "2026-12-17T02:59:31Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 377,
+    "protocols": {
+      "http": 2029,
+      "https": 2251,
+      "socks4": 816,
+      "socks5": 658
+    },
+    "total": 5754,
+    "updatedAt": "2026-12-17T03:32:24Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 369,
+    "protocols": {
+      "http": 2108,
+      "https": 2439,
+      "socks4": 837,
+      "socks5": 683
+    },
+    "total": 6067,
+    "updatedAt": "2026-12-17T04:04:26Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 338,
+    "protocols": {
+      "http": 2194,
+      "https": 2414,
+      "socks4": 835,
+      "socks5": 681
+    },
+    "total": 6124,
+    "updatedAt": "2026-12-17T04:35:53Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 336,
+    "protocols": {
+      "http": 2058,
+      "https": 2352,
+      "socks4": 829,
+      "socks5": 684
+    },
+    "total": 5923,
+    "updatedAt": "2026-12-17T05:05:59Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 325,
+    "protocols": {
+      "http": 2132,
+      "https": 2433,
+      "socks4": 821,
+      "socks5": 692
+    },
+    "total": 6078,
+    "updatedAt": "2026-12-17T05:38:51Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 374,
+    "protocols": {
+      "http": 2081,
+      "https": 2548,
+      "socks4": 826,
+      "socks5": 701
+    },
+    "total": 6156,
+    "updatedAt": "2026-12-17T06:11:38Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 315,
+    "protocols": {
+      "http": 1580,
+      "https": 2221,
+      "socks4": 822,
+      "socks5": 705
+    },
+    "total": 5328,
+    "updatedAt": "2026-12-17T06:41:49Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 276,
+    "protocols": {
+      "http": 1580,
+      "https": 2063,
+      "socks4": 803,
+      "socks5": 674
+    },
+    "total": 5120,
+    "updatedAt": "2026-12-17T07:13:06Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 310,
+    "protocols": {
+      "http": 1781,
+      "https": 1632,
+      "socks4": 799,
+      "socks5": 704
+    },
+    "total": 4916,
+    "updatedAt": "2026-12-17T07:45:46Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 321,
+    "protocols": {
+      "http": 1885,
+      "https": 1594,
+      "socks4": 820,
+      "socks5": 704
+    },
+    "total": 5003,
+    "updatedAt": "2026-12-17T08:18:28Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 309,
+    "protocols": {
+      "http": 1737,
+      "https": 1724,
+      "socks4": 825,
+      "socks5": 732
+    },
+    "total": 5018,
+    "updatedAt": "2026-12-17T08:51:17Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 271,
+    "protocols": {
+      "http": 1448,
+      "https": 1812,
+      "socks4": 828,
+      "socks5": 763
+    },
+    "total": 4851,
+    "updatedAt": "2026-12-17T09:21:54Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 298,
+    "protocols": {
+      "http": 1717,
+      "https": 1865,
+      "socks4": 833,
+      "socks5": 775
+    },
+    "total": 5190,
+    "updatedAt": "2026-12-17T09:52:43Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 300,
+    "protocols": {
+      "http": 1798,
+      "https": 1684,
+      "socks4": 830,
+      "socks5": 755
+    },
+    "total": 5067,
+    "updatedAt": "2026-12-17T10:23:25Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 331,
+    "protocols": {
+      "http": 1410,
+      "https": 1582,
+      "socks4": 823,
+      "socks5": 702
+    },
+    "total": 4517,
+    "updatedAt": "2026-12-17T10:55:29Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 336,
+    "protocols": {
+      "http": 1480,
+      "https": 1456,
+      "socks4": 824,
+      "socks5": 677
+    },
+    "total": 4437,
+    "updatedAt": "2026-12-17T11:26:32Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 350,
+    "protocols": {
+      "http": 1688,
+      "https": 1523,
+      "socks4": 808,
+      "socks5": 663
+    },
+    "total": 4682,
+    "updatedAt": "2026-12-17T11:58:59Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 342,
+    "protocols": {
+      "http": 1503,
+      "https": 1531,
+      "socks4": 790,
+      "socks5": 672
+    },
+    "total": 4496,
+    "updatedAt": "2026-12-17T12:29:31Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 334,
+    "protocols": {
+      "http": 1504,
+      "https": 1588,
+      "socks4": 810,
+      "socks5": 679
+    },
+    "total": 4581,
+    "updatedAt": "2026-12-17T13:01:36Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 321,
+    "protocols": {
+      "http": 1551,
+      "https": 1550,
+      "socks4": 817,
+      "socks5": 706
+    },
+    "total": 4624,
+    "updatedAt": "2026-12-17T13:31:55Z"
+  },
+  {
+    "countriesCount": 120,
+    "fast": 288,
+    "protocols": {
+      "http": 1475,
+      "https": 1387,
+      "socks4": 809,
+      "socks5": 697
+    },
+    "total": 4368,
+    "updatedAt": "2026-12-17T14:02:13Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 304,
+    "protocols": {
+      "http": 1318,
+      "https": 1388,
+      "socks4": 795,
+      "socks5": 690
+    },
+    "total": 4191,
+    "updatedAt": "2026-12-17T14:34:44Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 290,
+    "protocols": {
+      "http": 1282,
+      "https": 1443,
+      "socks4": 777,
+      "socks5": 708
+    },
+    "total": 4210,
+    "updatedAt": "2026-12-17T15:06:28Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 299,
+    "protocols": {
+      "http": 1364,
+      "https": 1459,
+      "socks4": 778,
+      "socks5": 713
+    },
+    "total": 4314,
+    "updatedAt": "2026-12-17T15:38:19Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 242,
+    "protocols": {
+      "http": 1338,
+      "https": 1368,
+      "socks4": 736,
+      "socks5": 710
+    },
+    "total": 4152,
+    "updatedAt": "2026-12-17T16:10:38Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 234,
+    "protocols": {
+      "http": 1209,
+      "https": 1258,
+      "socks4": 671,
+      "socks5": 698
+    },
+    "total": 3836,
+    "updatedAt": "2026-12-17T16:41:30Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 276,
+    "protocols": {
+      "http": 1263,
+      "https": 1268,
+      "socks4": 639,
+      "socks5": 662
+    },
+    "total": 3832,
+    "updatedAt": "2026-12-17T17:12:19Z"
+  },
+  {
+    "countriesCount": 114,
+    "fast": 279,
+    "protocols": {
+      "http": 1271,
+      "https": 1134,
+      "socks4": 649,
+      "socks5": 643
+    },
+    "total": 3697,
+    "updatedAt": "2026-12-17T17:43:39Z"
+  },
+  {
+    "countriesCount": 116,
+    "fast": 301,
+    "protocols": {
+      "http": 1149,
+      "https": 1127,
+      "socks4": 652,
+      "socks5": 620
+    },
+    "total": 3548,
+    "updatedAt": "2026-12-17T18:15:25Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 358,
+    "protocols": {
+      "http": 1514,
+      "https": 1495,
+      "socks4": 773,
+      "socks5": 668
+    },
+    "total": 4450,
+    "updatedAt": "2026-12-17T18:46:21Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 369,
+    "protocols": {
+      "http": 1549,
+      "https": 1759,
+      "socks4": 793,
+      "socks5": 720
+    },
+    "total": 4821,
+    "updatedAt": "2026-12-17T19:16:51Z"
+  },
+  {
+    "countriesCount": 118,
+    "fast": 361,
+    "protocols": {
+      "http": 1448,
+      "https": 1808,
+      "socks4": 806,
+      "socks5": 705
+    },
+    "total": 4767,
+    "updatedAt": "2026-12-17T19:47:43Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 361,
+    "protocols": {
+      "http": 2066,
+      "https": 2289,
+      "socks4": 816,
+      "socks5": 701
+    },
+    "total": 5872,
+    "updatedAt": "2026-12-17T20:20:33Z"
+  },
+  {
+    "countriesCount": 129,
+    "fast": 388,
+    "protocols": {
+      "http": 2405,
+      "https": 2627,
+      "socks4": 808,
+      "socks5": 668
+    },
+    "total": 6508,
+    "updatedAt": "2026-12-17T20:51:45Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 435,
+    "protocols": {
+      "http": 2821,
+      "https": 2955,
+      "socks4": 805,
+      "socks5": 640
+    },
+    "total": 7221,
+    "updatedAt": "2026-12-17T21:24:23Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 421,
+    "protocols": {
+      "http": 2656,
+      "https": 3104,
+      "socks4": 801,
+      "socks5": 663
+    },
+    "total": 7224,
+    "updatedAt": "2026-12-17T21:56:58Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 429,
+    "protocols": {
+      "http": 3003,
+      "https": 3161,
+      "socks4": 802,
+      "socks5": 673
+    },
+    "total": 7639,
+    "updatedAt": "2026-12-17T22:28:44Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 358,
+    "protocols": {
+      "http": 3060,
+      "https": 3312,
+      "socks4": 807,
+      "socks5": 647
+    },
+    "total": 7826,
+    "updatedAt": "2026-12-17T22:59:46Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 323,
+    "protocols": {
+      "http": 2539,
+      "https": 2933,
+      "socks4": 799,
+      "socks5": 619
+    },
+    "total": 6890,
+    "updatedAt": "2026-12-17T23:30:30Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 327,
+    "protocols": {
+      "http": 1655,
+      "https": 2547,
+      "socks4": 803,
+      "socks5": 642
+    },
+    "total": 5647,
+    "updatedAt": "2026-12-18T00:01:28Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 348,
+    "protocols": {
+      "http": 2484,
+      "https": 2656,
+      "socks4": 820,
+      "socks5": 635
+    },
+    "total": 6595,
+    "updatedAt": "2026-12-18T00:33:19Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 338,
+    "protocols": {
+      "http": 2713,
+      "https": 2991,
+      "socks4": 824,
+      "socks5": 622
+    },
+    "total": 7150,
+    "updatedAt": "2026-12-18T01:05:47Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 351,
+    "protocols": {
+      "http": 2600,
+      "https": 2935,
+      "socks4": 816,
+      "socks5": 627
+    },
+    "total": 6978,
+    "updatedAt": "2026-12-18T01:38:32Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 354,
+    "protocols": {
+      "http": 1874,
+      "https": 2813,
+      "socks4": 832,
+      "socks5": 661
+    },
+    "total": 6180,
+    "updatedAt": "2026-12-18T02:09:44Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 354,
+    "protocols": {
+      "http": 2341,
+      "https": 2376,
+      "socks4": 839,
+      "socks5": 670
+    },
+    "total": 6226,
+    "updatedAt": "2026-12-18T02:40:54Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 382,
+    "protocols": {
+      "http": 2654,
+      "https": 2747,
+      "socks4": 836,
+      "socks5": 648
+    },
+    "total": 6885,
+    "updatedAt": "2026-12-18T03:13:36Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 361,
+    "protocols": {
+      "http": 2830,
+      "https": 2774,
+      "socks4": 828,
+      "socks5": 663
+    },
+    "total": 7095,
+    "updatedAt": "2026-12-18T03:44:21Z"
+  },
+  {
+    "countriesCount": 128,
+    "fast": 393,
+    "protocols": {
+      "http": 2408,
+      "https": 2801,
+      "socks4": 836,
+      "socks5": 677
+    },
+    "total": 6722,
+    "updatedAt": "2026-12-18T04:16:03Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 365,
+    "protocols": {
+      "http": 1585,
+      "https": 2432,
+      "socks4": 825,
+      "socks5": 662
+    },
+    "total": 5504,
+    "updatedAt": "2026-12-18T04:46:17Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 444,
+    "protocols": {
+      "http": 2445,
+      "https": 2643,
+      "socks4": 827,
+      "socks5": 713
+    },
+    "total": 6628,
+    "updatedAt": "2026-12-18T05:18:14Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 432,
+    "protocols": {
+      "http": 3258,
+      "https": 2986,
+      "socks4": 841,
+      "socks5": 753
+    },
+    "total": 7838,
+    "updatedAt": "2026-12-18T05:48:46Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 387,
+    "protocols": {
+      "http": 2740,
+      "https": 2897,
+      "socks4": 850,
+      "socks5": 761
+    },
+    "total": 7248,
+    "updatedAt": "2026-12-18T06:22:01Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 344,
+    "protocols": {
+      "http": 1584,
+      "https": 2404,
+      "socks4": 838,
+      "socks5": 737
+    },
+    "total": 5563,
+    "updatedAt": "2026-12-18T06:52:13Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 390,
+    "protocols": {
+      "http": 2210,
+      "https": 2359,
+      "socks4": 857,
+      "socks5": 752
+    },
+    "total": 6178,
+    "updatedAt": "2026-12-18T07:22:58Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 357,
+    "protocols": {
+      "http": 2081,
+      "https": 2501,
+      "socks4": 858,
+      "socks5": 763
+    },
+    "total": 6203,
+    "updatedAt": "2026-12-18T07:53:09Z"
+  },
+  {
+    "countriesCount": 128,
+    "fast": 337,
+    "protocols": {
+      "http": 2093,
+      "https": 2631,
+      "socks4": 866,
+      "socks5": 765
+    },
+    "total": 6355,
+    "updatedAt": "2026-12-18T08:25:40Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 324,
+    "protocols": {
+      "http": 2210,
+      "https": 2503,
+      "socks4": 859,
+      "socks5": 712
+    },
+    "total": 6284,
+    "updatedAt": "2026-12-18T08:55:53Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 319,
+    "protocols": {
+      "http": 1780,
+      "https": 2188,
+      "socks4": 852,
+      "socks5": 694
+    },
+    "total": 5514,
+    "updatedAt": "2026-12-18T09:28:24Z"
+  },
+  {
+    "countriesCount": 121,
+    "fast": 316,
+    "protocols": {
+      "http": 1853,
+      "https": 2112,
+      "socks4": 858,
+      "socks5": 738
+    },
+    "total": 5561,
+    "updatedAt": "2026-12-18T09:59:34Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 364,
+    "protocols": {
+      "http": 1943,
+      "https": 2177,
+      "socks4": 875,
+      "socks5": 743
+    },
+    "total": 5738,
+    "updatedAt": "2026-12-18T10:32:20Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 349,
+    "protocols": {
+      "http": 2036,
+      "https": 1923,
+      "socks4": 896,
+      "socks5": 717
+    },
+    "total": 5572,
+    "updatedAt": "2026-12-18T11:04:08Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 326,
+    "protocols": {
+      "http": 1938,
+      "https": 1987,
+      "socks4": 886,
+      "socks5": 712
+    },
+    "total": 5523,
+    "updatedAt": "2026-12-18T11:35:35Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 373,
+    "protocols": {
+      "http": 2227,
+      "https": 2348,
+      "socks4": 892,
+      "socks5": 718
+    },
+    "total": 6185,
+    "updatedAt": "2026-12-18T12:07:33Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 324,
+    "protocols": {
+      "http": 1730,
+      "https": 2180,
+      "socks4": 884,
+      "socks5": 715
+    },
+    "total": 5509,
+    "updatedAt": "2026-12-18T12:39:13Z"
+  },
+  {
+    "countriesCount": 122,
+    "fast": 301,
+    "protocols": {
+      "http": 1632,
+      "https": 1679,
+      "socks4": 894,
+      "socks5": 727
+    },
+    "total": 4932,
+    "updatedAt": "2026-12-18T13:09:43Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 268,
+    "protocols": {
+      "http": 1693,
+      "https": 1581,
+      "socks4": 891,
+      "socks5": 745
+    },
+    "total": 4910,
+    "updatedAt": "2026-12-18T13:42:37Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 269,
+    "protocols": {
+      "http": 1984,
+      "https": 1856,
+      "socks4": 903,
+      "socks5": 758
+    },
+    "total": 5501,
+    "updatedAt": "2026-12-18T14:13:56Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 365,
+    "protocols": {
+      "http": 2050,
+      "https": 2171,
+      "socks4": 916,
+      "socks5": 753
+    },
+    "total": 5890,
+    "updatedAt": "2026-12-18T14:46:29Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 360,
+    "protocols": {
+      "http": 2341,
+      "https": 2256,
+      "socks4": 925,
+      "socks5": 756
+    },
+    "total": 6278,
+    "updatedAt": "2026-12-18T15:16:40Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 355,
+    "protocols": {
+      "http": 2538,
+      "https": 2569,
+      "socks4": 930,
+      "socks5": 786
+    },
+    "total": 6823,
+    "updatedAt": "2026-12-18T15:49:10Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 367,
+    "protocols": {
+      "http": 1905,
+      "https": 2391,
+      "socks4": 928,
+      "socks5": 797
+    },
+    "total": 6021,
+    "updatedAt": "2026-12-18T16:20:57Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 351,
+    "protocols": {
+      "http": 2085,
+      "https": 2203,
+      "socks4": 918,
+      "socks5": 782
+    },
+    "total": 5988,
+    "updatedAt": "2026-12-18T16:52:35Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 391,
+    "protocols": {
+      "http": 2040,
+      "https": 2218,
+      "socks4": 930,
+      "socks5": 792
+    },
+    "total": 5980,
+    "updatedAt": "2026-12-18T17:25:34Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 450,
+    "protocols": {
+      "http": 1522,
+      "https": 1977,
+      "socks4": 916,
+      "socks5": 765
+    },
+    "total": 5180,
+    "updatedAt": "2026-12-18T17:56:04Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 390,
+    "protocols": {
+      "http": 1585,
+      "https": 1964,
+      "socks4": 936,
+      "socks5": 788
+    },
+    "total": 5273,
+    "updatedAt": "2026-12-18T18:28:28Z"
+  },
+  {
+    "countriesCount": 129,
+    "fast": 423,
+    "protocols": {
+      "http": 1967,
+      "https": 2320,
+      "socks4": 931,
+      "socks5": 737
+    },
+    "total": 5955,
+    "updatedAt": "2026-12-18T19:01:14Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 455,
+    "protocols": {
+      "http": 1854,
+      "https": 2266,
+      "socks4": 939,
+      "socks5": 756
+    },
+    "total": 5815,
+    "updatedAt": "2026-12-18T19:33:22Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 480,
+    "protocols": {
+      "http": 2188,
+      "https": 2684,
+      "socks4": 939,
+      "socks5": 765
+    },
+    "total": 6576,
+    "updatedAt": "2026-12-18T20:03:23Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 446,
+    "protocols": {
+      "http": 2088,
+      "https": 2353,
+      "socks4": 937,
+      "socks5": 740
+    },
+    "total": 6118,
+    "updatedAt": "2026-12-18T20:36:17Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 461,
+    "protocols": {
+      "http": 2227,
+      "https": 2368,
+      "socks4": 939,
+      "socks5": 750
+    },
+    "total": 6284,
+    "updatedAt": "2026-12-18T21:09:12Z"
+  },
+  {
+    "countriesCount": 129,
+    "fast": 462,
+    "protocols": {
+      "http": 2432,
+      "https": 2487,
+      "socks4": 950,
+      "socks5": 758
+    },
+    "total": 6627,
+    "updatedAt": "2026-12-18T21:39:27Z"
+  },
+  {
+    "countriesCount": 128,
+    "fast": 465,
+    "protocols": {
+      "http": 3476,
+      "https": 3387,
+      "socks4": 950,
+      "socks5": 771
+    },
+    "total": 8584,
+    "updatedAt": "2026-12-18T22:09:32Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 318,
+    "protocols": {
+      "http": 3172,
+      "https": 3339,
+      "socks4": 951,
+      "socks5": 770
+    },
+    "total": 8232,
+    "updatedAt": "2026-12-18T22:40:30Z"
+  },
+  {
+    "countriesCount": 128,
+    "fast": 429,
+    "protocols": {
+      "http": 3343,
+      "https": 3321,
+      "socks4": 961,
+      "socks5": 783
+    },
+    "total": 8408,
+    "updatedAt": "2026-12-18T23:12:03Z"
+  },
+  {
+    "countriesCount": 128,
+    "fast": 483,
+    "protocols": {
+      "http": 3364,
+      "https": 3505,
+      "socks4": 956,
+      "socks5": 779
+    },
+    "total": 8604,
+    "updatedAt": "2026-12-18T23:44:00Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 566,
+    "protocols": {
+      "http": 2846,
+      "https": 3276,
+      "socks4": 975,
+      "socks5": 763
+    },
+    "total": 7860,
+    "updatedAt": "2026-12-19T00:15:08Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 608,
+    "protocols": {
+      "http": 2788,
+      "https": 3246,
+      "socks4": 980,
+      "socks5": 756
+    },
+    "total": 7770,
+    "updatedAt": "2026-12-19T00:48:00Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 495,
+    "protocols": {
+      "http": 2609,
+      "https": 2902,
+      "socks4": 975,
+      "socks5": 753
+    },
+    "total": 7239,
+    "updatedAt": "2026-12-19T01:19:34Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 406,
+    "protocols": {
+      "http": 2891,
+      "https": 3311,
+      "socks4": 983,
+      "socks5": 811
+    },
+    "total": 7996,
+    "updatedAt": "2026-12-19T01:52:25Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 403,
+    "protocols": {
+      "http": 3018,
+      "https": 3273,
+      "socks4": 988,
+      "socks5": 815
+    },
+    "total": 8094,
+    "updatedAt": "2026-12-19T02:23:31Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 390,
+    "protocols": {
+      "http": 3086,
+      "https": 3411,
+      "socks4": 992,
+      "socks5": 798
+    },
+    "total": 8287,
+    "updatedAt": "2026-12-19T02:54:47Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 399,
+    "protocols": {
+      "http": 3315,
+      "https": 3473,
+      "socks4": 989,
+      "socks5": 788
+    },
+    "total": 8565,
+    "updatedAt": "2026-12-19T03:25:34Z"
+  },
+  {
+    "countriesCount": 128,
+    "fast": 449,
+    "protocols": {
+      "http": 2936,
+      "https": 3513,
+      "socks4": 990,
+      "socks5": 812
+    },
+    "total": 8251,
+    "updatedAt": "2026-12-19T03:56:12Z"
+  },
+  {
+    "countriesCount": 129,
+    "fast": 489,
+    "protocols": {
+      "http": 2837,
+      "https": 3384,
+      "socks4": 998,
+      "socks5": 824
+    },
+    "total": 8043,
+    "updatedAt": "2026-12-19T04:26:49Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 416,
+    "protocols": {
+      "http": 2845,
+      "https": 3269,
+      "socks4": 993,
+      "socks5": 821
+    },
+    "total": 7928,
+    "updatedAt": "2026-12-19T04:57:27Z"
+  },
+  {
+    "countriesCount": 128,
+    "fast": 397,
+    "protocols": {
+      "http": 2429,
+      "https": 3122,
+      "socks4": 986,
+      "socks5": 822
+    },
+    "total": 7359,
+    "updatedAt": "2026-12-19T05:29:04Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 507,
+    "protocols": {
+      "http": 2853,
+      "https": 3057,
+      "socks4": 979,
+      "socks5": 816
+    },
+    "total": 7705,
+    "updatedAt": "2026-12-19T06:01:16Z"
+  },
+  {
+    "countriesCount": 127,
+    "fast": 490,
+    "protocols": {
+      "http": 3278,
+      "https": 3358,
+      "socks4": 988,
+      "socks5": 840
+    },
+    "total": 8464,
+    "updatedAt": "2026-12-19T06:31:37Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 359,
+    "protocols": {
+      "http": 2409,
+      "https": 2931,
+      "socks4": 984,
+      "socks5": 838
+    },
+    "total": 7162,
+    "updatedAt": "2026-12-19T07:03:00Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 383,
+    "protocols": {
+      "http": 2201,
+      "https": 2605,
+      "socks4": 994,
+      "socks5": 826
+    },
+    "total": 6626,
+    "updatedAt": "2026-12-19T07:33:17Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 360,
+    "protocols": {
+      "http": 2690,
+      "https": 2385,
+      "socks4": 991,
+      "socks5": 819
+    },
+    "total": 6885,
+    "updatedAt": "2026-12-19T08:04:15Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 347,
+    "protocols": {
+      "http": 2084,
+      "https": 2331,
+      "socks4": 990,
+      "socks5": 828
+    },
+    "total": 6233,
+    "updatedAt": "2026-12-19T08:36:55Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 351,
+    "protocols": {
+      "http": 1628,
+      "https": 2019,
+      "socks4": 983,
+      "socks5": 824
+    },
+    "total": 5454,
+    "updatedAt": "2026-12-19T09:08:37Z"
+  },
+  {
+    "countriesCount": 123,
+    "fast": 399,
+    "protocols": {
+      "http": 1998,
+      "https": 1888,
+      "socks4": 972,
+      "socks5": 795
+    },
+    "total": 5653,
+    "updatedAt": "2026-12-19T09:38:47Z"
+  },
+  {
+    "countriesCount": 126,
+    "fast": 407,
+    "protocols": {
+      "http": 2064,
+      "https": 1847,
+      "socks4": 978,
+      "socks5": 819
+    },
+    "total": 5708,
+    "updatedAt": "2026-12-19T10:10:30Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 447,
+    "protocols": {
+      "http": 2102,
+      "https": 1879,
+      "socks4": 983,
+      "socks5": 835
+    },
+    "total": 5799,
+    "updatedAt": "2026-12-19T10:41:11Z"
+  },
+  {
+    "countriesCount": 125,
+    "fast": 391,
+    "protocols": {
+      "http": 1884,
+      "https": 1680,
+      "socks4": 972,
+      "socks5": 803
+    },
+    "total": 5339,
+    "updatedAt": "2026-12-19T11:13:10Z"
+  },
+  {
+    "countriesCount": 124,
+    "fast": 328,
+    "protocols": {
+      "http": 1815,
+      "https": 1516,
+      "socks4": 919,
+      "socks5": 807
+    },
+    "total": 5057,
+    "updatedAt": "2026-12-19T11:43:41Z"
+  },
+  {
+    "countriesCount": 119,
+    "fast": 347,
+    "protocols": {
+      "http": 1690,
+      "https": 1496,
+      "socks4": 854,
+      "socks5": 817
+    },
+    "total": 4857,
+    "updatedAt": "2026-12-19T12:16:03Z"
+  },
+  {
+    "countriesCount": 117,
+    "fast": 346,
+    "protocols": {
+      "http": 1601,
+      "https": 1428,
+      "socks4": 823,
+      "socks5": 803
+    },
+    "total": 4655,
+    "updatedAt": "2026-12-19T12:47:59Z"
+  }
+]
