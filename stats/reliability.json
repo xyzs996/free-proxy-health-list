@@ -1,0 +1,132 @@
+{
+  "blocked": 3,
+  "byProtocol": {
+    "http": {
+      "blocked": 3,
+      "failed": 38,
+      "intercepted": 12,
+      "medianLatencyMs": 1994,
+      "relayRate": 0.5,
+      "sampled": 100,
+      "successRate": 0.47,
+      "working": 47
+    },
+    "https": {
+      "blocked": 0,
+      "failed": 65,
+      "intercepted": 0,
+      "medianLatencyMs": 4616,
+      "relayRate": 0.35,
+      "sampled": 100,
+      "successRate": 0.35,
+      "working": 35
+    },
+    "socks4": {
+      "blocked": 0,
+      "failed": 50,
+      "intercepted": 0,
+      "medianLatencyMs": 1998,
+      "relayRate": 0.5,
+      "sampled": 100,
+      "successRate": 0.5,
+      "working": 50
+    },
+    "socks5": {
+      "blocked": 0,
+      "failed": 61,
+      "intercepted": 0,
+      "medianLatencyMs": 1426,
+      "relayRate": 0.39,
+      "sampled": 100,
+      "successRate": 0.39,
+      "working": 39
+    }
+  },
+  "byTarget": {
+    "http://api.ipify.org/": {
+      "blocked": 3,
+      "failed": 76,
+      "intercepted": 5,
+      "medianLatencyMs": 2067,
+      "relayRate": 0.46,
+      "sampled": 150,
+      "successRate": 0.44,
+      "working": 66
+    },
+    "http://icanhazip.com/": {
+      "blocked": 0,
+      "failed": 73,
+      "intercepted": 7,
+      "medianLatencyMs": 1436,
+      "relayRate": 0.4667,
+      "sampled": 150,
+      "successRate": 0.4667,
+      "working": 70
+    },
+    "https://api.ipify.org/": {
+      "blocked": 0,
+      "failed": 38,
+      "intercepted": 0,
+      "medianLatencyMs": 3299,
+      "relayRate": 0.24,
+      "sampled": 50,
+      "successRate": 0.24,
+      "working": 12
+    },
+    "https://icanhazip.com/": {
+      "blocked": 0,
+      "failed": 27,
+      "intercepted": 0,
+      "medianLatencyMs": 4941,
+      "relayRate": 0.46,
+      "sampled": 50,
+      "successRate": 0.46,
+      "working": 23
+    }
+  },
+  "datasetSize": 8736,
+  "failed": 214,
+  "intercepted": 12,
+  "listSuccessRate": 0.417033,
+  "listSuccessRateBasis": {
+    "http": 3366,
+    "https": 3578,
+    "socks4": 1000,
+    "socks5": 792
+  },
+  "listSuccessRateInterval": [
+    0.30322268754714127,
+    0.540587216622773
+  ],
+  "method": "Sample of the published list stratified by protocol, drawn evenly so each protocol is measured with the same precision, and fetched end-to-end through each proxy against a protocol-appropriate third-party URL. successRate is the rate within that sample, which is an average over protocols and not the rate of the list: listSuccessRate re-weights it by how many of each protocol were actually published. relayRate also counts fetches the target itself refused, which the proxy still had to carry both ways.",
+  "relayRate": 0.435,
+  "sampled": 400,
+  "successRate": 0.4275,
+  "targets": [
+    "http://api.ipify.org/",
+    "http://icanhazip.com/",
+    "https://api.ipify.org/",
+    "https://icanhazip.com/"
+  ],
+  "targetsByProtocol": {
+    "http": [
+      "http://api.ipify.org/",
+      "http://icanhazip.com/"
+    ],
+    "https": [
+      "https://api.ipify.org/",
+      "https://icanhazip.com/"
+    ],
+    "socks4": [
+      "http://api.ipify.org/",
+      "http://icanhazip.com/"
+    ],
+    "socks5": [
+      "http://api.ipify.org/",
+      "http://icanhazip.com/"
+    ]
+  },
+  "timeoutSeconds": 8.0,
+  "updatedAt": "2026-12-26T08:06:15Z",
+  "working": 171
+}
